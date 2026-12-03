@@ -41,8 +41,9 @@ final class AddressZenSymfonyBundle extends AbstractBundle
 
         $children->scalarNode('api_key')
             ->info('Your API key (ak_…) or licensee key (sl_…). Use %env(ADDRESSZEN_API_KEY)%.')
-            ->isRequired()
-            ->cannotBeEmpty();
+            // Checked when the client is built, not here, so the bundle installs
+            // and the container compiles before the application configures it.
+            ->defaultNull();
 
         $children->scalarNode('management_key')
             ->info('Your Management Key (uk_…) for key, licensee and config operations. Keep it in an environment variable.')

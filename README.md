@@ -1,3 +1,5 @@
+<img src="https://docs.addresszen.com/img/sdks/php.svg" alt="" width="72">
+
 # AddressZen Symfony Bundle
 
 Configure your AddressZen API key once and inject the [PHP SDK](https://packagist.org/packages/addresszen/sdk) client into your services. Symfony 6.4, 7 or 8, PHP 8.2 or later.
